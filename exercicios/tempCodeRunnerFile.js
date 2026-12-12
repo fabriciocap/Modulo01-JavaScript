@@ -1,1 +1,0 @@
-Sequência de Fibonacci
